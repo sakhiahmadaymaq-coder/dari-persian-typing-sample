@@ -1,1 +1,0 @@
-# dari-persian-typing-sample
